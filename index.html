@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nguyên liệu pha chế Phương Vy</title>
-<meta name="claude:search" content="Trang bán hàng tông hồng pastel của Nguyên liệu pha chế Phương Vy, có chú dê cười, 90 ô sản phẩm, công thức, chính sách, liên hệ Facebook, Zalo và form hỏi giá.">
+<meta name="claude:search" content="Trang bán hàng tông hồng của Nguyên liệu pha chế Phương Vy, có chú dê cười, lì xì rơi, dải nhóm sản phẩm chạy chữ, 90 ô sản phẩm, công thức và form hỏi giá qua Zalo.">
 <style>
   :root{--xanh:#8e3358;--cam:#c9486f;--nen:#fdeef3}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -67,15 +67,27 @@
   #mau-gui{max-width:none;background:#fff;border:1px solid #f6d3df;border-radius:18px;padding:20px}
   .nut,.sp button,.sp,.o,input,select,textarea{border-radius:14px}
   @media(max-width:850px){.hai{grid-template-columns:1fr}}
+
+  .lx{position:absolute;top:-40px;width:22px;height:30px;background:#d7192a;border-radius:3px;box-shadow:0 2px 5px rgba(120,0,20,.25);animation:roi 9s linear infinite;pointer-events:none}
+  .lx::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:#b50f1f;border-radius:3px 3px 50% 50%}
+  .lx::after{content:"";position:absolute;left:7px;top:6px;width:8px;height:8px;border-radius:50%;background:#ffd45c}
+  .bang>:not(.lx):not(.hoa){z-index:1}
+  .dai{background:#b3122e;color:#fff;overflow:hidden;white-space:nowrap}
+  .chay{display:flex;width:max-content;animation:chay 35s linear infinite}
+  .chay>div{display:flex}
+  .chay span{padding:15px 0;font-weight:700}
+  .chay span::after{content:"●";font-size:9px;margin:0 30px;vertical-align:middle}
+  @keyframes chay{to{transform:translateX(-50%)}}
+  @media(prefers-reduced-motion:reduce){.lx{display:none}.dai{white-space:normal}.chay{animation:none;width:auto;flex-wrap:wrap;justify-content:center}.chay>div{flex-wrap:wrap;justify-content:center}.chay>div+div{display:none}}
 </style>
 </head>
 <body>
 <header><div class="khung">
   <div class="ten">NGUYÊN LIỆU PHA CHẾ PHƯƠNG VY</div>
-  <nav><a href="#san-pham">Sản phẩm</a><a href="#cong-thuc">Công thức</a><a href="#chinh-sach">Chính sách</a><a href="#lien-he">Liên hệ</a></nav>
+  <nav><a href="#san-pham">Sản phẩm</a><a href="#cong-thuc">Công thức pha chế</a><a href="#lien-he">Liên hệ</a></nav>
 </div></header>
 
-<div class="bang">
+<div class="bang"><span class="lx" style="left:3%;animation-delay:1s;animation-duration:8s" aria-hidden="true"></span><span class="lx" style="left:12%;animation-delay:5s;animation-duration:10s" aria-hidden="true"></span><span class="lx" style="left:22%;animation-delay:2.5s;animation-duration:9s" aria-hidden="true"></span><span class="lx" style="left:34%;animation-delay:7s;animation-duration:11s" aria-hidden="true"></span><span class="lx" style="left:64%;animation-delay:0.5s;animation-duration:10s" aria-hidden="true"></span><span class="lx" style="left:76%;animation-delay:4s;animation-duration:8s" aria-hidden="true"></span><span class="lx" style="left:87%;animation-delay:2s;animation-duration:9s" aria-hidden="true"></span><span class="lx" style="left:96%;animation-delay:6s;animation-duration:11s" aria-hidden="true"></span>
   <span class="hoa" style="left:6%;animation-delay:0s" aria-hidden="true">✿</span><span class="hoa" style="left:17%;animation-delay:3s" aria-hidden="true">✿</span><span class="hoa" style="left:29%;animation-delay:6s" aria-hidden="true">✿</span><span class="hoa" style="left:70%;animation-delay:1.5s" aria-hidden="true">✿</span><span class="hoa" style="left:82%;animation-delay:4.5s" aria-hidden="true">✿</span><span class="hoa" style="left:93%;animation-delay:7.5s" aria-hidden="true">✿</span>
   <svg class="de" viewBox="0 0 240 240" role="img" aria-label="Dê vui cười chúc Tết">
   <circle cx="120" cy="124" r="108" fill="#f5a9c1"/>
@@ -99,6 +111,8 @@
   <p id="cau">Bán sản phẩm BKB, UpDeli, Agary: syrup, bột pha chế, topping.</p>
   <a class="nut" href="#san-pham">XEM SẢN PHẨM</a>
 </div>
+
+<div class="dai" aria-label="Nhóm sản phẩm"><div class="chay"><div><span>Bột pha chế</span><span>Trà lá</span><span>Topping thạch &amp; trân châu</span><span>Trái cây đóng hộp</span><span>Sữa tươi / Sữa đặc / Đường</span><span>Siro / Mứt / Sinh tố / Sốt</span><span>Đồ ăn vặt</span><span>Máy móc &amp; dụng cụ pha chế</span><span>Kem &amp; bột làm kem</span><span>Nguyên liệu bánh / Nguyên liệu khác</span></div><div aria-hidden="true"><span>Bột pha chế</span><span>Trà lá</span><span>Topping thạch &amp; trân châu</span><span>Trái cây đóng hộp</span><span>Sữa tươi / Sữa đặc / Đường</span><span>Siro / Mứt / Sinh tố / Sốt</span><span>Đồ ăn vặt</span><span>Máy móc &amp; dụng cụ pha chế</span><span>Kem &amp; bột làm kem</span><span>Nguyên liệu bánh / Nguyên liệu khác</span></div></div></div>
 
 <section id="san-pham"><div class="khung">
   <h2>Sản phẩm</h2>
@@ -199,15 +213,6 @@
 <section id="cong-thuc" class="mau"><div class="khung">
   <h2>Công thức pha chế</h2>
   <div class="ba"><div class="o"><div class="anh"><span>Ảnh món 1</span></div><h3>Công thức 1</h3><p>Nguyên liệu và cách pha: …</p></div><div class="o"><div class="anh"><span>Ảnh món 2</span></div><h3>Công thức 2</h3><p>Nguyên liệu và cách pha: …</p></div><div class="o"><div class="anh"><span>Ảnh món 3</span></div><h3>Công thức 3</h3><p>Nguyên liệu và cách pha: …</p></div></div>
-</div></section>
-
-<section id="chinh-sach"><div class="khung">
-  <h2>Chính sách cho quán và đại lý</h2>
-  <div class="ba">
-    <div class="o"><h3>Chiết khấu theo đơn</h3><p>Đơn từ …: giảm …%</p></div>
-    <div class="o"><h3>Hỗ trợ vận chuyển</h3><p>Đơn từ …: hỗ trợ …đ</p></div>
-    <div class="o"><h3>Đại lý, nhà phân phối</h3><p>Điều kiện và quyền lợi: …</p></div>
-  </div>
 </div></section>
 
 <section id="lien-he" class="mau"><div class="khung">
