@@ -1,1 +1,242 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyên liệu pha chế Phương Vy</title>
+<meta name="claude:search" content="Trang bán hàng của Nguyên liệu pha chế Phương Vy, đầu trang có chú dê cười chúc Tết chuyển động, 90 ô sản phẩm đánh số, công thức, chính sách và form hỏi giá qua Zalo.">
+<style>
+  :root{--xanh:#14432f;--cam:#c4581c;--nen:#f6f3ec}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2a24;background:#fff;line-height:1.55}
+  .khung{max-width:1100px;margin:auto;padding:0 18px}
+  header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid var(--cam)}
+  header .khung{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+  .ten{font-weight:800;font-size:20px;color:var(--xanh)}
+  nav{display:flex;flex-wrap:wrap;gap:18px}
+  nav a{color:#1f2a24;text-decoration:none;font-weight:600}
+  .bang{background:var(--xanh);color:#fff;text-align:center;padding:64px 18px}
+  .bang h1{font-size:clamp(28px,5vw,46px);line-height:1.2;margin-bottom:12px}
+  .bang p{min-height:3.2em;max-width:620px;margin:0 auto 20px}
+  .nut,.sp button{display:inline-block;background:var(--cam);color:#fff;border:0;border-radius:8px;padding:12px 24px;font:700 15px inherit;text-decoration:none;cursor:pointer}
+  section{padding:48px 0;scroll-margin-top:70px}
+  section.mau{background:var(--nen)}
+  h2{color:var(--xanh);font-size:28px;margin-bottom:22px}
+  .luoi{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .ba{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .sp,.o{background:#fff;border:1px solid #e2ddd0;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+  .anh{position:relative;aspect-ratio:1;background:#eee9dd;display:flex;align-items:center;justify-content:center;color:#6d6a5f}
+  .anh img{width:100%;height:100%;object-fit:cover}
+  .anh b{position:absolute;top:8px;left:8px;background:var(--xanh);color:#fff;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px}
+  .o .anh{aspect-ratio:4/3}
+  .tt{padding:12px;display:flex;flex-direction:column;gap:4px}
+  .o h3,.o p{padding:0 12px 10px} .o h3{padding-top:10px}
+  h3{font-size:16px}
+  .gia{color:var(--cam);font-weight:700}
+  .sp button{padding:9px;margin-top:6px}
+  form{display:grid;gap:12px;max-width:520px}
+  label{display:grid;gap:4px;font-weight:600}
+  input,select,textarea{font:inherit;padding:11px;border:1px solid #c9c4b6;border-radius:8px;width:100%;background:#fff}
+  footer{background:#0d2d1f;color:#e9efe9;padding:32px 0}
+  footer a{color:#fff}
+  .zalo{position:fixed;right:16px;bottom:16px;z-index:6;background:#0068ff;color:#fff;border-radius:30px;padding:13px 20px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+  @media(max-width:850px){.luoi{grid-template-columns:repeat(2,1fr)}.ba{grid-template-columns:1fr}}
+  @media(max-width:420px){.luoi{gap:10px}.tt{padding:9px}}
 
+  .bang{position:relative;overflow:hidden;background:linear-gradient(135deg,#14432f,#1d6a47)}
+  .bang>*{position:relative}
+  .de{display:block;width:min(240px,60vw);margin:0 auto 14px}
+  .tet{color:#ffd96a;font-weight:800;letter-spacing:1px;margin-bottom:6px}
+  .nhun{animation:nhun 2s ease-in-out infinite;transform-origin:120px 200px}
+  .tai1{animation:vay 1.2s ease-in-out infinite;transform-origin:84px 108px}
+  .tai2{animation:vay 1.2s ease-in-out infinite reverse;transform-origin:156px 108px}
+  .mat{animation:chop 3.5s infinite;transform-origin:120px 108px}
+  .hoa{position:absolute;top:-30px;font-size:22px;color:#ffd96a;animation:roi 9s linear infinite;pointer-events:none}
+  @keyframes nhun{50%{transform:translateY(-8px) rotate(3deg)}}
+  @keyframes vay{50%{transform:rotate(12deg)}}
+  @keyframes chop{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.2)}}
+  @keyframes roi{to{transform:translateY(720px) rotate(360deg)}}
+  @media(prefers-reduced-motion:reduce){.de *,.hoa{animation:none!important}.hoa{display:none}
+</style>
+</head>
+<body>
+<header><div class="khung">
+  <div class="ten">NGUYÊN LIỆU PHA CHẾ PHƯƠNG VY</div>
+  <nav><a href="#san-pham">Sản phẩm</a><a href="#cong-thuc">Công thức</a><a href="#chinh-sach">Chính sách</a><a href="#lien-he">Liên hệ</a></nav>
+</div></header>
+
+<div class="bang">
+  <span class="hoa" style="left:6%;animation-delay:0s" aria-hidden="true">✿</span><span class="hoa" style="left:17%;animation-delay:3s" aria-hidden="true">✿</span><span class="hoa" style="left:29%;animation-delay:6s" aria-hidden="true">✿</span><span class="hoa" style="left:70%;animation-delay:1.5s" aria-hidden="true">✿</span><span class="hoa" style="left:82%;animation-delay:4.5s" aria-hidden="true">✿</span><span class="hoa" style="left:93%;animation-delay:7.5s" aria-hidden="true">✿</span>
+  <svg class="de" viewBox="0 0 240 240" role="img" aria-label="Dê vui cười chúc Tết">
+  <circle cx="120" cy="124" r="108" fill="#b3261e"/>
+  <g class="nhun">
+    <path d="M88 76C76 34 46 24 26 46c24-10 40 8 50 40zM152 76c12-42 42-52 62-30-24-10-40 8-50 40z" fill="#e9b949"/>
+    <path d="M70 42l-7 12M83 52l-10 9M170 42l7 12M157 52l10 9" stroke="#a9781f" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <g class="tai1"><ellipse cx="60" cy="112" rx="32" ry="14" fill="#fff6e8" transform="rotate(22 60 112)"/><ellipse cx="58" cy="112" rx="19" ry="7" fill="#f3a7a0" transform="rotate(22 58 112)"/></g>
+    <g class="tai2"><ellipse cx="180" cy="112" rx="32" ry="14" fill="#fff6e8" transform="rotate(-22 180 112)"/><ellipse cx="182" cy="112" rx="19" ry="7" fill="#f3a7a0" transform="rotate(-22 182 112)"/></g>
+    <path d="M120 58c38 0 56 28 52 66-3 34-22 78-52 78s-49-44-52-78c-4-38 14-66 52-66z" fill="#fff6e8"/>
+    <path d="M104 62q6-20 16-8 10-12 16 8-16 10-32 0z" fill="#fff"/>
+    <g class="mat" stroke="#3a241c" stroke-width="6" fill="none" stroke-linecap="round"><path d="M87 112q10-12 20 0M133 112q10-12 20 0"/></g>
+    <circle cx="86" cy="132" r="9" fill="#f7b3ab"/><circle cx="154" cy="132" r="9" fill="#f7b3ab"/>
+    <ellipse cx="120" cy="150" rx="31" ry="21" fill="#fbe3cc"/>
+    <circle cx="110" cy="143" r="3.5" fill="#3a241c"/><circle cx="130" cy="143" r="3.5" fill="#3a241c"/>
+    <path d="M100 154q20 30 40 0z" fill="#8c2f26"/><path d="M110 165q10-7 20 0-10 8-20 0z" fill="#f08a83"/>
+    <path d="M103 196q17 8 34 0-3 30-20 44 4-16-4-20-9-7-10-24z" fill="#fff6e8" stroke="#cdb48f" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>
+  <div class="tet">CHÚC MỪNG NĂM MỚI ĐINH MÙI 2027</div>
+  <h1>Nguyên liệu pha chế Phương Vy</h1>
+  <p id="cau">Bán sản phẩm BKB, UpDeli, Agary: syrup, bột pha chế, topping.</p>
+  <a class="nut" href="#san-pham">XEM SẢN PHẨM</a>
+</div>
+
+<section id="san-pham"><div class="khung">
+  <h2>Sản phẩm</h2>
+  <div class="luoi">
+      <article class="sp"><div class="anh"><b>1</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Bột vị hương khoai môn BKB</h3><p>Quy cách: túi 1kg</p><p class="gia">Giá: …</p><button type="button" data-sp="Bột vị hương khoai môn BKB 1kg">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>2</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 2</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 2">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>3</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 3</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 3">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>4</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 4</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 4">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>5</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 5</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 5">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>6</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 6</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 6">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>7</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 7</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 7">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>8</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 8</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 8">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>9</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 9</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 9">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>10</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 10</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 10">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>11</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 11</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 11">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>12</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 12</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 12">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>13</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 13</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 13">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>14</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 14</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 14">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>15</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 15</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 15">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>16</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 16</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 16">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>17</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 17</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 17">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>18</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 18</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 18">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>19</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 19</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 19">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>20</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 20</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 20">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>21</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 21</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 21">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>22</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 22</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 22">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>23</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 23</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 23">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>24</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 24</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 24">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>25</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 25</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 25">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>26</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 26</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 26">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>27</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 27</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 27">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>28</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 28</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 28">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>29</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 29</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 29">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>30</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 30</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 30">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>31</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 31</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 31">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>32</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 32</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 32">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>33</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 33</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 33">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>34</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 34</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 34">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>35</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 35</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 35">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>36</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 36</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 36">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>37</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 37</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 37">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>38</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 38</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 38">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>39</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 39</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 39">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>40</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 40</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 40">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>41</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 41</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 41">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>42</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 42</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 42">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>43</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 43</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 43">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>44</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 44</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 44">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>45</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 45</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 45">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>46</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 46</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 46">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>47</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 47</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 47">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>48</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 48</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 48">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>49</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 49</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 49">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>50</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 50</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 50">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>51</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 51</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 51">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>52</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 52</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 52">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>53</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 53</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 53">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>54</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 54</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 54">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>55</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 55</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 55">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>56</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 56</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 56">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>57</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 57</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 57">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>58</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 58</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 58">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>59</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 59</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 59">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>60</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 60</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 60">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>61</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 61</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 61">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>62</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 62</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 62">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>63</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 63</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 63">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>64</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 64</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 64">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>65</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 65</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 65">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>66</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 66</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 66">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>67</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 67</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 67">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>68</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 68</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 68">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>69</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 69</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 69">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>70</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 70</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 70">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>71</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 71</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 71">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>72</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 72</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 72">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>73</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 73</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 73">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>74</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 74</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 74">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>75</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 75</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 75">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>76</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 76</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 76">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>77</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 77</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 77">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>78</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 78</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 78">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>79</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 79</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 79">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>80</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 80</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 80">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>81</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 81</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 81">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>82</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 82</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 82">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>83</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 83</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 83">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>84</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 84</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 84">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>85</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 85</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 85">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>86</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 86</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 86">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>87</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 87</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 87">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>88</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 88</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 88">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>89</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 89</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 89">Hỏi giá</button></div></article>
+      <article class="sp"><div class="anh"><b>90</b><span>Ảnh sản phẩm</span></div><div class="tt"><h3>Sản phẩm số 90</h3><p>Quy cách: …</p><p class="gia">Giá: …</p><button type="button" data-sp="Sản phẩm số 90">Hỏi giá</button></div></article>
+  </div>
+</div></section>
+
+<section id="cong-thuc" class="mau"><div class="khung">
+  <h2>Công thức pha chế</h2>
+  <div class="ba"><div class="o"><div class="anh"><span>Ảnh món 1</span></div><h3>Công thức 1</h3><p>Nguyên liệu và cách pha: …</p></div><div class="o"><div class="anh"><span>Ảnh món 2</span></div><h3>Công thức 2</h3><p>Nguyên liệu và cách pha: …</p></div><div class="o"><div class="anh"><span>Ảnh món 3</span></div><h3>Công thức 3</h3><p>Nguyên liệu và cách pha: …</p></div></div>
+</div></section>
+
+<section id="chinh-sach"><div class="khung">
+  <h2>Chính sách cho quán và đại lý</h2>
+  <div class="ba">
+    <div class="o"><h3>Chiết khấu theo đơn</h3><p>Đơn từ …: giảm …%</p></div>
+    <div class="o"><h3>Hỗ trợ vận chuyển</h3><p>Đơn từ …: hỗ trợ …đ</p></div>
+    <div class="o"><h3>Đại lý, nhà phân phối</h3><p>Điều kiện và quyền lợi: …</p></div>
+  </div>
+</div></section>
+
+<section id="lien-he" class="mau"><div class="khung">
+  <h2>Nhận báo giá</h2>
+  <form id="mau-gui">
+    <label>Bạn là<select name="loai"><option>Chủ quán</option><option>Đang chuẩn bị mở quán</option><option>Đại lý / Nhà phân phối</option><option>Khác</option></select></label>
+    <label>Họ tên<input name="ten" required></label>
+    <label>Số điện thoại<input name="sdt" type="tel" required></label>
+    <label>Sản phẩm cần hỏi<textarea name="nd" rows="3"></textarea></label>
+    <button class="nut">Gửi qua Zalo</button>
+    <p id="bao" role="status"></p>
+  </form>
+</div></section>
+
+<footer><div class="khung">
+  <p><b>NGUYÊN LIỆU PHA CHẾ PHƯƠNG VY</b></p>
+  <p>Zalo / Hotline: <a href="https://zalo.me/0983649339">0983.64.9339</a></p>
+  <p>Địa chỉ: …</p>
+</div></footer>
+<a class="zalo" href="https://zalo.me/0983649339" target="_blank" rel="noopener">Chat Zalo</a>
+
+<script>
+(function () {
+  var cau = ["Bán sản phẩm BKB, UpDeli, Agary: syrup, bột pha chế, topping.", "Tư vấn nguyên liệu cho quán mới mở.", "Nhận báo giá cho quán, đại lý và nhà phân phối."], i = 0;
+  setInterval(function () { i = (i + 1) % cau.length; document.getElementById("cau").textContent = cau[i]; }, 4000);
+  var f = document.getElementById("mau-gui");
+  document.querySelectorAll("[data-sp]").forEach(function (b) {
+    b.onclick = function () { f.nd.value = "Tôi cần hỏi giá: " + b.dataset.sp; document.getElementById("lien-he").scrollIntoView(); };
+  });
+  f.onsubmit = function (e) {
+    e.preventDefault();
+    var t = "Khách: " + f.loai.value + "\nHọ tên: " + f.ten.value + "\nSĐT: " + f.sdt.value + "\nCần: " + f.nd.value;
+    var bao = document.getElementById("bao");
+    window.open("https://zalo.me/0983649339", "_blank");
+    navigator.clipboard.writeText(t).then(function () { bao.textContent = "Đã sao chép nội dung. Bạn dán vào khung chat Zalo rồi bấm gửi."; },
+      function () { bao.textContent = "Bạn nhắn Zalo 0983.64.9339 nội dung sau: " + t; });
+  };
+})();
+</script>
+</body>
+</html>
